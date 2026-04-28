@@ -1,0 +1,12 @@
+Student_ID,Name,Register_No,Subject,Max_Marks,Internal,External,Total,Grade,Result
+26875,Shamil C U,23BCCE133,Cloud Computing Fundamentals,100,40,58,98,A+,PASS
+26875,Shamil C U,23BCCE133,Cyber Security & Ethical Hacking,100,38,56,94,A+,PASS
+26875,Shamil C U,23BCCE133,Python for Data Science,100,35,52,87,A,PASS
+26875,Shamil C U,23BCCE133,Network Security & Cryptography,100,39,57,96,A+,PASS
+26875,Shamil C U,23BCCE133,Operating Systems Security,100,34,53,87,A,PASS
+26875,Shamil C U,23BCCE133,Cloud Infrastructure Management,100,37,56,93,A+,PASS
+26876,Alice Johnson,23BCCE134,Cloud Computing Fundamentals,100,36,54,90,A,PASS
+26876,Alice Johnson,23BCCE134,Cyber Security & Ethical Hacking,100,33,50,83,B+,PASS
+26876,Alice Johnson,23BCCE134,Python for Data Science,100,30,48,78,B,PASS
+26877,Bob Kumar,23BCCE135,Cloud Computing Fundamentals,100,28,42,70,C,PASS
+26877,Bob Kumar,23BCCE135,Cyber Security & Ethical Hacking,100,25,38,63,C,PASS

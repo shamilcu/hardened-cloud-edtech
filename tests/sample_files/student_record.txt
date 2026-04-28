@@ -1,0 +1,44 @@
+=========================================================
+  STUDENT ACADEMIC RECORD
+  Hardened Cloud Infrastructure for EdTech Data
+  Project PRJN26-188
+=========================================================
+
+PERSONAL INFORMATION
+--------------------
+Name            : Shamil C U
+Campus ID       : 26875
+Register Number : 23BCCE133
+Programme       : BCA — Cloud Computing, Cyber Security & Ethical Hacking
+Academic Year   : 2023–2026
+Batch           : 2023
+
+SEMESTER 5 GRADES
+-----------------
+Subject                                    Credits  Grade  Points
+------------------------------------------------------------------
+Cloud Computing Fundamentals               4        A+     10.0
+Cyber Security & Ethical Hacking           4        A+     10.0
+Python for Data Science                    3        A      9.0
+Network Security & Cryptography            4        A+     10.0
+Operating Systems Security                 3        A      9.0
+Cloud Infrastructure Management           3        A+     10.0
+Project Work (PRJN26-188)                  6        A+     10.0
+------------------------------------------------------------------
+Total Credits: 27    SGPA: 9.86    CGPA: 9.72
+
+ATTENDANCE
+----------
+Theory Classes  : 94%
+Lab Sessions    : 98%
+Overall         : 95%
+
+REMARKS
+-------
+Excellent academic performance. Recommended for cloud security research
+internship. Final year project demonstrates strong understanding of
+applied cryptography and secure system design.
+
+NOTE: This file contains sensitive student PII and academic records.
+      Encrypt before uploading to cloud storage.
+=========================================================

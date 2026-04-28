@@ -1,0 +1,5 @@
+
+pip install -r requirements.txt
+python secure_storage.py encrypt --file tests/sample_files/student_record.txt --password YourPass
+python gui_app.py          # launch the GUI
+pytest tests/ -v           # run all 30 tests
